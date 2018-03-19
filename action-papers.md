@@ -2,6 +2,13 @@
 
 2018.03.19
 
+## CVPR 2018
+Can Spatiotemporal 3D CNNs Retrace the History of 2D CNNs and ImageNet? [[arXiv:1711.09577]](https://arxiv.org/abs/1711.09577)[[code]](https://github.com/kenshohara/3D-ResNets-PyTorch)
+
+_Kensho Hara, Hirokatsu Kataoka, Yutaka Satoh_
+
+2018.03.18
+
 ## ICCV 2017
 Action Tubelet Detector for Spatio-Temporal Action Localization[[arXiv:1705.01861]](https://arxiv.org/abs/1705.01861)[[project page]](http://thoth.inrialpes.fr/src/ACTdetector/)[[code]](https://github.com/vkalogeiton/caffe/tree/act-detector)
 
