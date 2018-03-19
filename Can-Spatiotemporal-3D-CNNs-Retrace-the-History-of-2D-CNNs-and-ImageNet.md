@@ -5,6 +5,7 @@
 # **Synthesis**
 ## models
 ![](https://github.com/wyhsirius/Research-wiki/blob/master/Screen%20Shot%202018-03-19%20at%2011.01.13%20PM.png)
+![](https://github.com/wyhsirius/Research-wiki/blob/master/Screen%20Shot%202018-03-19%20at%2011.53.03%20PM.png)
 1. ResNet block(basic): 2 convolutional layers, each is followed by a BN and a ReLU. A shortcut pass connects the top of the block to the layer just before the last ReLU in the block. (ResNet-18, ReNet-34)  
 2. ResNet block(bottleneck blocks): 3 convolutional layers, kernel size of 1th and 3rd layers are 1x1x1, 2nd is 3x3x3. short pass is the same as basic onee. (REsNet-50, ResNet-101, ResNet-152, ResNet-200)
 2. pre-activation ResNet: similar but not the same to bottleneck, the order of BN and ReLU are different.
