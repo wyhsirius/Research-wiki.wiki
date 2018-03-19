@@ -1,7 +1,7 @@
 ## 2018
 
 ### CVPR
-Can Spatiotemporal 3D CNNs Retrace the History of 2D CNNs and ImageNet? [[arXiv:1711.09577]](https://arxiv.org/abs/1711.09577)[[code]](https://github.com/kenshohara/3D-ResNets-PyTorch)
+Can Spatiotemporal 3D CNNs Retrace the History of 2D CNNs and ImageNet? [[arXiv:1711.09577]](https://arxiv.org/abs/1711.09577)[[code]](https://github.com/kenshohara/3D-ResNets-PyTorch)[[notes]]
 
 _Kensho Hara, Hirokatsu Kataoka, Yutaka Satoh_
 
