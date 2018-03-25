@@ -18,7 +18,7 @@ _Vicky Kalogeiton, Philippe Weinzaepfel, Vittorio Ferrari, Cordelia Schmid_
 
 ### CVPR 
 Quo Vadis, Action Recognition ? A New Model and the Kinetics Dataset [[arXiv:1705.07750]](https://arxiv.org/abs/1705.07750)
-[[code]](https://github.com/deepmind/kinetics-i3d)
+[[code]](https://github.com/deepmind/kinetics-i3d)[[notes]](https://github.com/wyhsirius/Research-wiki/wiki/Quo-Vadis,-Action-Recognition%3F-A-New-Model-and-the-Kinetics-Dataset)
 
 _Joao Carreira, Andrew Zisserman_
 
