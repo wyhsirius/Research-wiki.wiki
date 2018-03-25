@@ -1,1 +1,5 @@
-Deep Temporal Linear Encoding Networks
+**# Objective**
+
+**# Synthesis**
+
+**# Conclusion**
