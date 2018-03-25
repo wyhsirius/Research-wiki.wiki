@@ -35,12 +35,12 @@ datasets: UCF101, HMDB-51, ActivityNet, Kinetics
 ## Comparisons
 1. train on Kinetics
 - ResNet-200, ResNet-152 achieves the best performance on Kinetics, 73.7% average accuracy
-- ResNeXt-101 achieves 78.4% average accuracy (input: 3x64x112x112), outperforms RGB-I3D (input: 3x64x224x224), the input size resnet is smaller than inception
+- ResNeXt-101 achieves 78.4% average accuracy (input: 3x64x112x112), outperforms RGB-I3D (input: 3x64x224x224) 78.2%, the input size of ResNeXt-101 is smaller than inception
 - Two-stream I3D achieves the highest score, 80.8% average accuracy
 2. fine-tuning on UCF101 and HMDB-51:train conv5_x + fully connected layer
 - ResNeXt-101 achieve the best result 90.7%(UCF101) and 63.8%(HMDB-51) outperforms training from scratch ResNet-18 42.4%(UCF101) and 17.1(HMDB-51), which indicates that deep 3D resnet can perfom well when doing fin-tune
-- compared wiht other methods, two-stream I3D got the best accuracy, ResNeXt-101 is the 2nd.
-- DenseNet-121 were lower than those of ResNet-50, which indicates that its greter efficiency did not contribute on fine-tuning of 3D CNNs
+- compared wiht other methods, Two-stream I3D got the best accuracy(98.0% on UCF101 and 80.7% on HMDB51,averaged 3 splits, pretrained on Kinetics and ImagNet), ResNeXt-101 is the 2nd(94.5% on UCF101 and 70.2% on HMDB-51, averaged 3 splits).
+- DenseNet-121 were lower than those of ResNet-50, which indicates that its greter efficiency did not contribute on fine-tuning of 3D CNNs.
 
 ## Conclusions
 - ResNet-18 training resulted in significant overfitting for UCF-101, HMDB-51, and ActivityNet but not for Kinetics.
