@@ -60,6 +60,7 @@ With all the 3 splits of UCF101 and HMDB-51:
 
 # **Conclusions**
 Prtrained on large dataset has a benefit in transfer learning from videos
+
 Future work(the relationship between space and time):
 - action tube
 - attention mechanisms
