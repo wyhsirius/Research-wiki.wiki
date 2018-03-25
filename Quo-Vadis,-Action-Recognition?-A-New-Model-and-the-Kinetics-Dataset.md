@@ -54,7 +54,7 @@ without ImageNet(from Kinetics features, fine-tune the last layer):
 - UCF-101(train,test,1st split): 97.6%
 - HMDB-51(train,test,1st split): 81.3%
 
-With all the 3 splits of UCF101 and HMDB-51:
+With average over 3 splits of UCF101 and HMDB-51:
 - UCF101(Imagenet + Kinetics pretraining): 98.0%(best)
 - HMDB-51(Kinetics pretraining): 80.9%(best)
 
