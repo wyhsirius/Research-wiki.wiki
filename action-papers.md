@@ -8,15 +8,13 @@ _Kensho Hara, Hirokatsu Kataoka, Yutaka Satoh_
 
 ## 2017
 
-### ICCV
-Action Tubelet Detector for Spatio-Temporal Action Localization [[arXiv:1705.01861]](https://arxiv.org/abs/1705.01861)[[project page]](http://thoth.inrialpes.fr/src/ACTdetector/)[[code]](https://github.com/vkalogeiton/caffe/tree/act-detector)
+[ICCV2017]Action Tubelet Detector for Spatio-Temporal Action Localization [[arXiv:1705.01861]](https://arxiv.org/abs/1705.01861)[[project page]](http://thoth.inrialpes.fr/src/ACTdetector/)[[code]](https://github.com/vkalogeiton/caffe/tree/act-detector)
 
 _Vicky Kalogeiton, Philippe Weinzaepfel, Vittorio Ferrari, Cordelia Schmid_
 
 2018.03.18
-
-### CVPR 
-Quo Vadis, Action Recognition ? A New Model and the Kinetics Dataset [[arXiv:1705.07750]](https://arxiv.org/abs/1705.07750)
+ 
+[CVPR2017]Quo Vadis, Action Recognition ? A New Model and the Kinetics Dataset [[arXiv:1705.07750]](https://arxiv.org/abs/1705.07750)
 [[code]](https://github.com/deepmind/kinetics-i3d)[[notes]](https://github.com/wyhsirius/Research-wiki/wiki/Quo-Vadis,-Action-Recognition%3F-A-New-Model-and-the-Kinetics-Dataset)
 
 _Joao Carreira, Andrew Zisserman_
