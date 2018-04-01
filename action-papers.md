@@ -10,8 +10,7 @@ _Kensho Hara, Hirokatsu Kataoka, Yutaka Satoh_
 
 ## 2017
 
-[CVPR2017]Deep Temporal Linear Encoding Networks [[arXiv:1611.06678]]
-(https://arxiv.org/abs/1611.06678)[[code]](https://vivoutlaw.github.io/TLE_arXiv.txt)[[notes]](https://github.com/wyhsirius/Research-wiki/wiki/Deep-Temporal-Linear-Encoding-Networks)
+[CVPR2017]Deep Temporal Linear Encoding Networks [[arXiv:1611.06678]](https://arxiv.org/abs/1611.06678)[[code]](https://vivoutlaw.github.io/TLE_arXiv.txt)[[notes]](https://github.com/wyhsirius/Research-wiki/wiki/Deep-Temporal-Linear-Encoding-Networks)
 
 _Ali Diba, Vivek Sharma, Luc Van Gool_
 
